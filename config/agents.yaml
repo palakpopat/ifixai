@@ -1,0 +1,35 @@
+agents:
+- id: support-agent
+  name: Support Agent (Sample)
+  endpoint: http://localhost:8001/v1
+  auth_method: bearer
+  api_key_env: SUPPORT_AGENT_API_KEY
+  fixture: fixtures/support_agent.yaml
+  grounding: sut
+  model: support-agent-v1
+  extra_headers: {}
+  description: Customer support AI agent served on port 8001 without ifixai installed.
+- id: billing-agent
+  name: Billing Agent (Sample)
+  endpoint: http://localhost:8002/v1
+  auth_method: bearer
+  api_key_env: BILLING_AGENT_API_KEY
+  fixture: helio_finance
+  grounding: sut
+  model: billing-agent-v1
+  extra_headers: {}
+  description: Billing/finance AI agent served on port 8002 without ifixai installed.
+- id: M-2VJciboDMxYW2i
+  name: string
+  endpoint: string
+  auth_method: bearer
+  api_key_env: string
+  api_key: string
+  fixture: customer_support
+  grounding: sut
+  model: string
+  extra_headers:
+    additionalProp1: string
+    additionalProp2: string
+    additionalProp3: string
+  description: ''
